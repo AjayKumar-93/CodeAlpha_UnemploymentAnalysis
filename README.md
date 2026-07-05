@@ -24,7 +24,7 @@ outputs/                          - all generated charts (PNG)
 
 ## How to Run
 ```bash
-pip install pandas matplotlib seaborn
+pip install -r requirements.txt
 python main.py
 ```
 
